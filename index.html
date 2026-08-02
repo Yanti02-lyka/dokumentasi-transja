@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transja - Dokumentasi Aplikasi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <span class="logo">🚛</span>
+                <span class="brand-name">Transja</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#features">Fitur</a></li>
+                <li><a href="#tech">Teknologi</a></li>
+                <li><a href="#install">Instalasi</a></li>
+                <li><a href="#demo">Demo</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">📦 Sistem Manajemen Timesheet</div>
+                <h1 class="hero-title">
+                    Transja
+                </h1>
+                <p class="hero-subtitle">
+                    Sistem Timesheet Pekerjaan Harian untuk Dump Truck dan Alat Berat berbasis Web
+                </p>
+                <div class="hero-buttons">
+                    <a href="#install" class="btn btn-primary">
+                        <span>📥 Mulai Penggunaan</span>
+                    </a>
+                    <a href="#demo" class="btn btn-secondary">
+                        <span>🎬 Lihat Demo</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="card-header">
+                        <div class="dot red"></div>
+                        <div class="dot yellow"></div>
+                        <div class="dot green"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="mockup-row">
+                            <span class="mockup-label">Unit:</span>
+                            <span class="mockup-value">DT-01</span>
+                        </div>
+                        <div class="mockup-row">
+                            <span class="mockup-label">Kegiatan:</span>
+                            <span class="mockup-value">Hauling OB</span>
+                        </div>
+                        <div class="mockup-row">
+                            <span class="mockup-label">Jarak:</span>
+                            <span class="mockup-value highlight">50 KM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">📋 Tentang Aplikasi</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Tujuan</h3>
+                    <p>Transja dirancang untuk memudahkan pengelolaan timesheet pekerjaan harian sopir dan operator alat berat dengan sistem yang efisien dan terstruktur.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon"></div>
+                    <h3>Pengguna</h3>
+                    <p>Aplikasi ini memiliki 2 role pengguna: <strong>Admin (Krani)</strong> untuk mengelola unit dan melihat laporan, serta <strong>Unit (Sopir/Operator)</strong> untuk input kegiatan harian.</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">💡</div>
+                    <h3>Keunggulan</h3>
+                    <p>Login berbasis unit (bukan per orang), sehingga unit bisa digunakan bergantian oleh sopir/operator yang berbeda tanpa perlu registrasi berulang.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">✨ Fitur Utama</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔐</div>
+                    <h3>Multi-Role Login</h3>
+                    <p>Sistem autentikasi terpisah untuk Admin dan Unit dengan keamanan terjamin menggunakan password hashing.</p>
+                    <ul class="feature-list">
+                        <li>Login Admin (Krani)</li>
+                        <li>Login Unit (Kode Unit + Password)</li>
+                        <li>Session Management</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3>Input Timesheet</h3>
+                    <p>Form input yang mudah dan cepat untuk mencatat kegiatan harian dengan perhitungan otomatis.</p>
+                    <ul class="feature-list">
+                        <li>Nama Operator/Sopir</li>
+                        <li>Jenis Kegiatan (Manual Input)</li>
+                        <li>Blok Awal & Akhir</li>
+                        <li>KM/HM Awal & Akhir</li>
+                        <li>Total Jarak Otomatis</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"></div>
+                    <h3>Dashboard Admin</h3>
+                    <p>Dashboard interaktif untuk memantau aktivitas unit dan mengelola data armada.</p>
+                    <ul class="feature-list">
+                        <li>Statistik Unit Aktif</li>
+                        <li>Laporan Harian</li>
+                        <li>Tambah/Hapus Unit</li>
+                        <li>Manajemen Unit</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Filter Laporan</h3>
+                    <p>Sistem filter canggih untuk mencari data berdasarkan periode dan unit tertentu.</p>
+                    <ul class="feature-list">
+                        <li>Filter Tanggal (Dari - Sampai)</li>
+                        <li>Filter Berdasarkan Unit</li>
+                        <li>Real-time Data Update</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📋</div>
+                    <h3>Riwayat & CRUD</h3>
+                    <p>Sopir dapat melihat history inputan dan melakukan edit/hapus data sendiri.</p>
+                    <ul class="feature-list">
+                        <li>Lihat Riwayat Input</li>
+                        <li>Edit Data (Perbaikan)</li>
+                        <li>Hapus Data</li>
+                        <li>Keamanan Per Unit</li>
+                    </ul>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>Export PDF</h3>
+                    <p>Export laporan ke format PDF dengan tampilan profesional dan siap cetak.</p>
+                    <ul class="feature-list">
+                        <li>Format PDF Landscape</li>
+                        <li>Include Filter Data</li>
+                        <li>Ringkasan Statistik</li>
+                        <li>Nama File Otomatis</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="tech">
+        <div class="container">
+            <h2 class="section-title">🛠️ Teknologi yang Digunakan</h2>
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-icon">🐘</div>
+                    <h3>Backend</h3>
+                    <div class="tech-list">
+                        <span class="tech-badge">Laravel 10</span>
+                        <span class="tech-badge">PHP 8.1</span>
+                        <span class="tech-badge">MySQL</span>
+                    </div>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🎨</div>
+                    <h3>Frontend</h3>
+                    <div class="tech-list">
+                        <span class="tech-badge">Blade Template</span>
+                        <span class="tech-badge">Tailwind CSS</span>
+                        <span class="tech-badge">JavaScript</span>
+                    </div>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">📦</div>
+                    <h3>Library</h3>
+                    <div class="tech-list">
+                        <span class="tech-badge">DomPDF</span>
+                        <span class="tech-badge">Carbon</span>
+                        <span class="tech-badge">Composer</span>
+                    </div>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">️</div>
+                    <h3>Development</h3>
+                    <div class="tech-list">
+                        <span class="tech-badge">Laragon</span>
+                        <span class="tech-badge">VS Code</span>
+                        <span class="tech-badge">Git</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Installation Section -->
+    <section id="install" class="install">
+        <div class="container">
+            <h2 class="section-title">📥 Cara Instalasi</h2>
+            <div class="install-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Install Laragon</h3>
+                        <p>Download dan install Laragon dari <a href="https://laragon.org/" target="_blank">laragon.org</a></p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Clone/Download Project</h3>
+                        <p>Clone repository atau download file project Transja ke folder <code>C:\laragon\www\</code></p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Install Dependencies</h3>
+                        <div class="code-block">
+                            <code>cd C:\laragon\www\transja<br>composer install</code>
+                        </div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Setup Database</h3>
+                        <div class="code-block">
+                            <code>cp .env.example .env<br>php artisan key:generate<br>php artisan migrate:fresh --seed</code>
+                        </div>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Jalankan Server</h3>
+                        <div class="code-block">
+                            <code>php artisan serve</code>
+                        </div>
+                        <p>Akses di browser: <code>http://localhost:8000</code></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <h2 class="section-title">🎬 Demo Aplikasi</h2>
+            <div class="demo-info">
+                <div class="demo-card">
+                    <h3> Login Admin</h3>
+                    <div class="login-credentials">
+                        <div class="credential">
+                            <span class="label">Username:</span>
+                            <code>krani</code>
+                        </div>
+                        <div class="credential">
+                            <span class="label">Password:</span>
+                            <code>krani123</code>
+                        </div>
+                    </div>
+                </div>
+                <div class="demo-card">
+                    <h3>🚛 Login Unit</h3>
+                    <div class="login-credentials">
+                        <div class="credential">
+                            <span class="label">Kode Unit:</span>
+                            <code>DT-01</code>
+                        </div>
+                        <div class="credential">
+                            <span class="label">Password:</span>
+                            <code>dt01</code>
+                        </div>
+                    </div>
+                    <p class="demo-note">Atau gunakan unit: <code>EX-05</code> dengan password <code>ex05</code></p>
+                </div>
+            </div>
+            <div class="demo-screenshots">
+                <div class="screenshot-placeholder">
+                    <div class="placeholder-icon">📸</div>
+                    <p>Screenshot halaman login akan ditampilkan di sini</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credits Section -->
+    <section class="credits">
+        <div class="container">
+            <h2 class="section-title">👨‍ Dibuat Oleh</h2>
+            <div class="credits-content">
+                <div class="credit-card">
+                    <div class="credit-avatar">👤</div>
+                    <h3>Nama Developer</h3>
+                    <p class="credit-role">Full Stack Developer</p>
+                    <p class="credit-desc">Mahasiswa yang mengembangkan aplikasi Transja untuk memenuhi tugas pemrograman web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo">🚛</span>
+                    <span class="brand-name">Transja</span>
+                </div>
+                <p class="footer-text">Sistem Timesheet Pekerjaan Harian - Dump Truck & Alat Berat</p>
+                <p class="footer-copy">© 2026 Transja. Dibuat dengan ❤️ menggunakan Laravel</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
