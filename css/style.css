@@ -534,17 +534,34 @@ ul {
     color: var(--gray-600);
 }
 
-.screenshot-placeholder {
-    background: var(--gray-100);
-    border: var(--border-thick);
-    padding: 4rem 2rem;
-    text-align: center;
-    box-shadow: var(--shadow-hard);
+/* --- BARU: Grid untuk Screenshot --- */
+.demo-screenshots {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
 }
 
-.placeholder-icon {
-    font-size: 4rem;
-    margin-bottom: 1rem;
+.screenshot-placeholder {
+    background: var(--white);
+    border: var(--border-thick);
+    padding: 1rem;
+    text-align: center;
+    box-shadow: var(--shadow-hard);
+    transition: all 0.3s ease;
+}
+
+.screenshot-placeholder:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 8px 8px 0 var(--black);
+}
+
+.screenshot-placeholder img {
+    width: 100%;
+    height: auto;
+    border: 3px solid var(--black);
+    border-radius: 4px;
+    display: block;
 }
 
 /* Credits Section */
@@ -568,21 +585,25 @@ ul {
     box-shadow: var(--shadow-hard);
 }
 
-.credit-avatar {
-    font-size: 5rem;
-    margin-bottom: 1rem;
-}
-
-.credit-card h3 {
-    font-size: 2rem;
+/* --- BARU: Styling khusus untuk multiple h3 di credit card --- */
+.credit-card h3:first-of-type {
+    font-size: 2.2rem;
     margin-bottom: 0.5rem;
     color: var(--primary);
 }
 
-.credit-role {
-    font-weight: 600;
+.credit-card h3:not(:first-of-type) {
+    font-size: 1.1rem;
     color: var(--gray-600);
-    margin-bottom: 1rem;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.credit-desc {
+    margin-top: 1.5rem;
+    color: var(--gray-800);
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
 /* Footer */
@@ -638,7 +659,8 @@ ul {
     
     .features-grid,
     .tech-grid,
-    .about-content {
+    .about-content,
+    .demo-screenshots {
         grid-template-columns: 1fr;
     }
     
